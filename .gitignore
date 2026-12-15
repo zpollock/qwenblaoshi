@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime / user-generated data (your chat history and learning progress)
+qwenb-mind.json
+teacher.json
+
+# Editors / OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
